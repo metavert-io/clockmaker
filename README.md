@@ -4,7 +4,7 @@
 
 A clockmaker's bench at evening, made with [Daedala](https://github.com/metavert-io/daedala) and shown live in three.js WebGPU: a longcase clock, and on the bench a movement half-assembled in its cradle, loose wheels, files, screwdrivers, an eyeglass, tweezers, a bench vice holding a turns lathe, a leather mat, drawings with the gear calculations and an oil lamp, with the dusk through the window. Every model, texture and sound is made by Daedala. It is the demonstration of Daedala's hard-surface ops: `boolean`, `bevel`, `uv` and `remesh`.
 
-<!-- DEMO_REEL -->
+https://github.com/user-attachments/assets/a2f4d3b0-d23f-4492-a56c-a79fdd059d4f
 
 The pendulum, the anchor escapement and the gear train run live: the clock beats seconds, its hands show the real time and keep it, and it strikes the hour. You can open an exploded view (the hood slides off, then every part moves out along its arbor), lift a part out to read its card (teeth, module, pinion, turns an hour), wind the clock, run a time-lapse, walk round the room, or take the tour.
 
