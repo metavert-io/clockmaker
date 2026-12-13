@@ -1,0 +1,28 @@
+{
+  "name": "clockmaker",
+  "private": true,
+  "type": "module",
+  "description": "The Clockmaker's Workshop: a lamplit bench with a longcase clock and a half-built movement, every part made by Daedala's hard-surface ops (boolean, bevel, uv, remesh), the pendulum, escapement and gear train running live in three.js WebGPU.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "bake": "node --import ./tools/register.mjs tools/daedala-cli.mjs bake",
+    "test": "node --import ./tools/register.mjs tools/daedala-cli.mjs test scenes && node --import ./tools/register.mjs tools/daedala-cli.mjs plugin test clockwork && node --import ./tools/register.mjs --test plugins/clockwork/test/font.test.js",
+    "daedala": "node --import ./tools/register.mjs tools/daedala-cli.mjs",
+    "dev": "vite web",
+    "build": "vite build web",
+    "preview": "vite preview web",
+    "shot": "node tools/shot.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-simd-compat": "0.21.0",
+    "daedala": "github:metavert-io/daedala",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0",
+    "vite": "^7.0.0"
+  }
+}

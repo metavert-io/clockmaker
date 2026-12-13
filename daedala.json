@@ -1,0 +1,39 @@
+{
+  "name": "clockmaker",
+  "title": "The Clockmaker's Workshop",
+  "description": "A lamplit clockmaker's bench at evening: a longcase clock and a half-built movement, every wheel, plate, case board and ornament made by Daedala (boolean, bevel, uv, remesh), the pendulum, escapement and gear train running live in three.js WebGPU.",
+  "thumbnail": {
+    "src": "thumbnail.jpg",
+    "alt": "A lamplit clockmaker's workbench at dusk: an oil lamp, a half-assembled clock movement and tools on the bench, a window behind, and a mahogany longcase clock beside it."
+  },
+  "cli": "node --import ./tools/register.mjs tools/daedala-cli.mjs",
+  "scenes": [
+    "scenes/*.ts"
+  ],
+  "bakes": [
+    {
+      "name": "bake",
+      "run": "node --import ./tools/register.mjs bake.mjs",
+      "outputs": [
+        "web/public/data/**"
+      ],
+      "doc": "Every model and texture the page loads: node bake.mjs [movement case bench dial ...]."
+    }
+  ],
+  "outputs": [
+    "web/public/data/**"
+  ],
+  "params": "daedala.params.json",
+  "page": {
+    "dev": "http://127.0.0.1:5173/",
+    "preview": "http://127.0.0.1:4173/",
+    "run": "npm run dev",
+    "build": "npx vite build web",
+    "dist": "web/dist",
+    "shot": "node tools/shot.mjs <url> <out.png>"
+  },
+  "daedala": ">=0.1.0",
+  "plugins": [
+    "clockwork"
+  ]
+}

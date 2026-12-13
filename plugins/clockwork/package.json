@@ -1,0 +1,12 @@
+{
+  "name": "daedala-plugin-clockwork",
+  "version": "0.1.0",
+  "description": "The clockmaker's workshop's own Daedala ops",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "exports": { ".": "./index.js", "./solvers/escapement": "./solvers/escapement.js", "./lib/*": "./lib/*" },
+  "daedala": { "plugin": true },
+  "peerDependencies": { "daedala": ">=0.1.0-0" },
+  "scripts": { "test": "daedala plugin test && node --test \"test/*.test.js\"" }
+}
